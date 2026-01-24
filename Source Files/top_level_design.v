@@ -202,6 +202,7 @@ module top_level_design (
     );
 
     // ROM instantiation
+    (* keep_hierarchy = "yes", dont_touch = "true" *)
     rom64x32 rom_inst (
         .reset(reset_t),
         .addr(pc_out),
